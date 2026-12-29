@@ -125,7 +125,7 @@ function MemberInfo() {
     };
 
     try {
-      await axios.post("https://port-0-hanatour-back-my8d33zv0d1fb695.sel3.cloudtype.app/members", payload);
+      await axios.post("http://localhost:9070/members", payload);
       alert("회원가입이 완료되었습니다!");
       navigate("/login");
     } catch (err) {
