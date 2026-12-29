@@ -54,7 +54,7 @@ function ADProductForm() {
     formData.append('thumbnail', file); 
     // 서버 upload.single('thumbnail')과 이름이 같아야 함
 
-    axios.post('http://localhost:9070/packages', formData) // Content-Type은 axios가 자동 설정
+    axios.post('https://port-0-hanatour-back-my8d33zv0d1fb695.sel3.cloudtype.app/packages', formData) // Content-Type은 axios가 자동 설정
       .then(() => {
         alert('상품 등록이 완료되었습니다.');
         navigate('/admin/adproducts');
