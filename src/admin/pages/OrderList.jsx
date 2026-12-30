@@ -9,7 +9,7 @@ function OrderList() {
   //2. 회원목록 리스트 조회
   const loadData =()=>{
     axios
-    .get('http://localhost:9070/orders')
+    .get('https://port-0-hanatour-back-my8d33zv0d1fb695.sel3.cloudtype.app/orders')
     //요청 성공시
     .then(res => {
       setOrders(res.data);
