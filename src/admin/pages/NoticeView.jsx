@@ -7,7 +7,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faLink, faPencil } from "@fortawesome/free-solid-svg-icons";
 import { faUser, faTrashCan, faFileImage } from "@fortawesome/free-regular-svg-icons";
 
-const API_URL = "https://port-0-hanatour-back-my8d33zv0d1fb695.sel3.cloudtype.app/notices";
+const API_URL = "http://localhost:9070/notices";
 
 export default function NoticeView() {
   const { id } = useParams();
@@ -157,7 +157,7 @@ export default function NoticeView() {
               <FontAwesomeIcon icon={faFileImage} />
               <span>첨부</span>
               <a
-                href={`https://port-0-hanatour-back-my8d33zv0d1fb695.sel3.cloudtype.app/uploads/${encodeURIComponent(notice.file_path)}`}
+                href={`http://localhost:9070/uploads/${encodeURIComponent(notice.file_path)}`}
                 target="_blank"
                 rel="noreferrer"
               >

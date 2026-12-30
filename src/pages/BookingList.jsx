@@ -5,7 +5,7 @@ import "./css/BookingList.scss";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faChevronDown, faChevronUp } from "@fortawesome/free-solid-svg-icons";
 
-const API_BASE_URL = "https://port-0-hanatour-back-my8d33zv0d1fb695.sel3.cloudtype.app";
+const API_BASE_URL = "http://localhost:9070";
 
 const SIDEBAR_MENUS = [
   { key: "bookings", label: "예약내역", active: true },

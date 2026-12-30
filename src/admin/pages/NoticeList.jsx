@@ -3,7 +3,7 @@ import { Link, useNavigate } from "react-router";
 import axios from "axios";
 import "../css/Notice.scss";
 
-const API_URL = "https://port-0-hanatour-back-my8d33zv0d1fb695.sel3.cloudtype.app/notices";
+const API_URL = "http://localhost:9070/notices";
 const PAGE_SIZE = 11;
 
 export default function NoticeList() {

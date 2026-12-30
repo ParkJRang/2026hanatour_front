@@ -34,7 +34,7 @@ function DepartureItem({ departures, pkg }) {
         id,
         title: item.title,
         price: item.price,
-        image: `https://port-0-hanatour-back-my8d33zv0d1fb695.sel3.cloudtype.app/uploads/${pkg.img}`, // PackageItem의 이미지 경로와 똑같이
+        image: `http://localhost:9070/uploads/${pkg.img}`, // PackageItem의 이미지 경로와 똑같이
         // image: `${process.env.PUBLIC_URL}/images/productlist/${item.img || pkg.img}`, // PackageItem의 이미지 경로와 똑같이
         travelDate: item.schedule.split(' → ')[0],
         category: 'PACKAGE',
