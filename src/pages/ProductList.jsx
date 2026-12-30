@@ -45,7 +45,7 @@ function ProductList() {
   const [activeSort, setActiveSort] = useState('추천순'); //기본 추천순
 
   useEffect(() => {
-    axios.get(`http://localhost:9070/packages/list/${city}`)
+    axios.get(`https://port-0-hanatour-back-my8d33zv0d1fb695.sel3.cloudtype.app/packages/list/${city}`)
       .then((res) => {
         // DB 데이터 + products.js의 출발상품을 id로 합치기
         const merged = res.data.map((pkg) => {

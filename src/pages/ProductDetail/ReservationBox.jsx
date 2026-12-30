@@ -133,7 +133,7 @@ function ReservationBox({ product, pkg }) {
     let savedReservationNo = reservationNum;
     try {
       const res = await axios.post(
-        'http://localhost:9070/reservations',
+        'https://port-0-hanatour-back-my8d33zv0d1fb695.sel3.cloudtype.app/reservations',
         {
           package_id: packageId,
           product_id: product.id,             // 추가: 2001 (상세 페이지 링크용)
