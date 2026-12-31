@@ -139,6 +139,14 @@ export default function NoticeView() {
 
       <div className="noticeViewBody">
         <p>{notice.content}</p>
+        {notice.file_path && (
+          <p>
+            <img
+              src={`https://port-0-hanatour-back-my8d33zv0d1fb695.sel3.cloudtype.app/uploads/${encodeURIComponent(notice.file_path)}`}
+              alt="공지사항 첨부 이미지"
+            />
+          </p>
+        )}
       </div>
 
       {(notice.link_url || notice.file_path) && (
